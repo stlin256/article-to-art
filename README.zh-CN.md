@@ -12,11 +12,27 @@
 
 </div>
 
-<p align="center"><img src="assets/examples/training-trajectories.webp" alt="蜿蜒分岔的纸质路径通向远处风景" width="94%"></p>
+## 安装
 
-> **一篇文章，三种视觉隐喻，三张完整插图。**  
-> 不只修改配色，不拼成三联画，也不套用常见的 AI 科技海报模板。
+```bash
+npx skills add stlin256/article-to-art --skill a2a
+```
 
+在 Codex 中输入 `$a2a` 并粘贴文章。支持图像工具的 Agent 会生成三张独立插图；没有图像工具时则交付三套可直接使用的提示词。
+
+## 一篇文章，三种视觉诠释
+
+**示例主题：** 技术指标之外——对 A 股市场建立预测模型的思考。仅依靠价格衍生指标可能忽略政策、公众情绪、公司公告等外部信息。
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="assets/examples/refracted-market-signal.webp"><img src="assets/examples/refracted-market-signal.webp" alt="透过玻璃折射的市场走势" width="100%"></a><br><strong>折射</strong><br><sub>概念静物摄影 · 外部信息改变对信号的理解。</sub></td>
+<td width="33%" valign="top"><a href="assets/examples/market-context-collage.webp"><img src="assets/examples/market-context-collage.webp" alt="市场走势与机构、人群、文档的档案拼贴" width="100%"></a><br><strong>语境</strong><br><sub>档案拼贴 · 价格只是更大信息图景中的一层。</sub></td>
+<td width="33%" valign="top"><a href="assets/examples/market-signal-loom.webp"><img src="assets/examples/market-signal-loom.webp" alt="彩色几何信号与黑色走势交织" width="100%"></a><br><strong>信号织机</strong><br><sub>实验性几何印刷 · 不同输入重塑共同的轨迹。</sub></td>
+</tr>
+</table>
+
+<sub>同一篇文章主题的三张独立插图：原有玻璃静物作品和两张新生成的不同风格方案。点击任意图片可单独查看。画面为概念性示意，不代表真实市场数据或预测。</sub>
 
 ## 为什么做这个 Skill
 
@@ -129,7 +145,7 @@
 在支持 Agent Skills 的环境中安装（例如兼容的 Claude Code / Codex 工作流）：
 
 ```bash
-npx skills add stlin256/article-to-art
+npx skills add stlin256/article-to-art --skill a2a
 ```
 
 也可以将仓库中的 `skills/a2a` 文件夹复制到所用 Agent 的 Skills 目录。
@@ -166,11 +182,11 @@ $a2a 给下面的文章配图。
 ├── README.zh-CN.md          # 简体中文
 ├── LICENSE                  # MIT
 └── assets/
-    └── examples/            # 七张 WebP 案例图片
+    └── examples/            # 九张 WebP 案例图片
 ```
 
 ## 版权与声明
 
-本项目是独立创作的科研与技术文章美术指导工作流。我们使用 ChatGPT 生成了本仓库中的七张示例插图。
+本项目是独立创作的科研与技术文章美术指导工作流。我们使用 ChatGPT 生成了本仓库中的九张示例插图。
 
 项目采用 **MIT License**，详见 [LICENSE](LICENSE)。
