@@ -20,19 +20,7 @@ npx skills add stlin256/article-to-art --skill a2a
 
 In Codex, type `$a2a` and paste your article. An image-capable agent generates three separate images; without an image tool, A2A returns three ready-to-use prompts.
 
-## One article, three visual interpretations
-
-**Example brief:** Beyond Technical Indicators: Rethinking Predictive Models for China’s A-Share Market. Price-derived indicators alone may miss policy, public sentiment, company disclosures, and other contextual information.
-
-<table>
-<tr>
-<td width="33%" valign="top"><a href="assets/examples/refracted-market-signal.webp"><img src="assets/examples/refracted-market-signal.webp" alt="Stock-market traces refracted through glass" width="100%"></a><br><strong>Refraction</strong><br><sub>Conceptual still life · Context changes what a signal means.</sub></td>
-<td width="33%" valign="top"><a href="assets/examples/market-context-collage.webp"><img src="assets/examples/market-context-collage.webp" alt="Market trace woven into archival fragments of institutions, crowds and documents" width="100%"></a><br><strong>Context</strong><br><sub>Archival collage · Price is one layer in a larger story.</sub></td>
-<td width="33%" valign="top"><a href="assets/examples/market-signal-loom.webp"><img src="assets/examples/market-signal-loom.webp" alt="Colored geometric signals interweave with a jagged black ribbon" width="100%"></a><br><strong>Signal loom</strong><br><sub>Geometric print · Different inputs reshape a shared trajectory.</sub></td>
-</tr>
-</table>
-
-<sub>Three separate editorial images from the same article brief: the original glass study and two newly generated alternative art directions. Click any image to view it separately. Illustrations, not actual market data or forecasts.</sub>
+<p align="center"><img src="assets/examples/training-trajectories.webp" alt="A winding paper path branching toward a distant mountain postcard" width="94%"></p>
 
 ## Why this exists
 
@@ -184,11 +172,11 @@ with no text inside the images. [Paste your article here]
 ├── README.zh-CN.md          # 简体中文
 ├── LICENSE                  # MIT
 └── assets/
-    └── examples/            # Nine example editorial illustrations (WebP)
+    └── examples/            # Seven example editorial illustrations (WebP)
 ```
 
 ## Credits & license
 
-Made as an independent, reusable art-direction workflow for research and technical publishing. We generated all nine example illustrations with ChatGPT.
+Made as an independent, reusable art-direction workflow for research and technical publishing. We generated all seven example illustrations with ChatGPT.
 
 Released under the **MIT License**. See [LICENSE](LICENSE).
