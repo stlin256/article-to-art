@@ -14,9 +14,15 @@
 
 ## Install
 
-```bash
-npx skills add stlin256/article-to-art --skill a2a
-```
+Choose the installation route supported by your Agent Skills environment:
+
+| Distribution | Installation command |
+|---|---|
+| [Skills.sh](https://www.skills.sh/stlin256/article-to-art/a2a) | `npx skills add stlin256/article-to-art --skill a2a` |
+| [GitHub Skills · v1.0.0](https://github.com/stlin256/article-to-art/releases/tag/v1.0.0) | `gh skill install stlin256/article-to-art a2a --pin v1.0.0` |
+| [ClawHub](https://clawhub.ai/stlin256/skills/article-to-art) (OpenClaw) | `clawhub install @stlin256/article-to-art` |
+
+The GitHub source is MIT-licensed; the ClawHub package is published under MIT-0.
 
 In Codex, type `$a2a` and paste your article. An image-capable agent generates three separate images; without an image tool, A2A returns three ready-to-use prompts.
 
@@ -132,13 +138,7 @@ A new article normally receives three **different primary approaches** chosen fr
 
 ## Quick start
 
-Install this repository into an Agent Skills-compatible environment (for example, a compatible Claude Code or Codex setup):
-
-```bash
-npx skills add stlin256/article-to-art --skill a2a
-```
-
-Or copy the `skills/a2a` folder into your agent's skills directory.
+Use one of the [installation commands](#install) above, or copy the `skills/a2a` folder into your agent's skills directory.
 
 In Codex, invoke the installed skill with `$a2a`:
 
